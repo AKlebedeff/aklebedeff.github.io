@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**AKlebedeff/AKlebedeff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# SQL Documentation
 
-Here are some ideas to get you started:
+## Учебный проект по исследованию CDN
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Добро пожаловать на мой сайт!
+
+Данный проект разработан в рамках лабораторных
+работ по изучению сетей доставки контента (CDN).
+
+### Цели проекта
+
+- Создание и публикация статического сайта.
+- Подключение CDN Cloudflare.
+- Исследование механизмов кэширования.
+- Изучение TTL и инвалидации кэша.
+
+### Технологии
+
+- GitHub Pages
+- HTML
+- CSS
+- Cloudflare
+
+### Текущее состояние
+
+Лабораторная работа №0.
+Создание и публикация простейшей веб-страницы.
