@@ -1,2 +1,72 @@
 <!DOCTYPE html>
-<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Главная | Oracle SQL Handbook</title><link rel="stylesheet" href="style.css"></head><body><aside><small>ORACLE SQL 12c</small><h2>SQL Handbook</h2><nav><a class="active" href="index.html">Главная</a><a class="" href="about/index.html">О сайте</a><a class="" href="blog/post1.html">Блог</a><a class="" href="basics/select.html">SELECT</a><a class="" href="basics/filter.html">Фильтрация и сортировка</a><a class="" href="queries/join.html">JOIN</a><a class="" href="queries/aggregate.html">Агрегатные функции</a><a class="" href="queries/subquery.html">Подзапросы</a><a class="" href="advanced/cte.html">CTE</a><a class="" href="advanced/window.html">Оконные функции</a><a class="" href="plsql/index.html">PL/SQL</a><a class="" href="architecture/index.html">Архитектура</a><a class="" href="materials/index.html">Материалы</a></nav></aside><main><small>УЧЕБНАЯ ДОКУМЕНТАЦИЯ / CDN</small><h1>Главная</h1><article><p>Справочник Oracle SQL 12c. Учебный проект по исследованию CDN.</p><pre><code>SELECT * FROM employees;</code></pre><img src="images/test.jpg" alt="Учебная схема базы данных"><div class="tiles"><a class="tile" href="about/index.html">О сайте</a><a class="tile" href="blog/post1.html">Блог</a><a class="tile" href="basics/select.html">SELECT</a><a class="tile" href="basics/filter.html">Фильтрация и сортировка</a><a class="tile" href="queries/join.html">JOIN</a><a class="tile" href="queries/aggregate.html">Агрегатные функции</a><a class="tile" href="queries/subquery.html">Подзапросы</a><a class="tile" href="advanced/cte.html">CTE</a><a class="tile" href="advanced/window.html">Оконные функции</a><a class="tile" href="plsql/index.html">PL/SQL</a><a class="tile" href="architecture/index.html">Архитектура</a><a class="tile" href="materials/index.html">Материалы</a></div></article><a href="index.html">← На главную</a><footer>Учебный проект · Версия 1.0</footer></main></body></html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Главная | Oracle SQL Handbook</title><link rel="stylesheet" href="style.css"></head>
+<section class="dynamic-panel">
+
+    <h2>Интерактивная панель SQL Handbook</h2>
+
+    <div class="dashboard-grid">
+
+        <div class="dynamic-card">
+            <h3>Серверное время</h3>
+
+            <p id="server-time">Загрузка...</p>
+
+            <button onclick="loadServerTime()">
+                Обновить данные
+            </button>
+        </div>
+
+        <div class="dynamic-card">
+            <h3>Мониторинг API</h3>
+
+            <p id="api-status">Проверка...</p>
+
+            <p id="api-latency"></p>
+
+            <p id="processing-time"></p>
+        </div>
+
+    </div>
+
+    <div class="dynamic-card">
+
+        <h3>Поиск по SQL-командам</h3>
+
+        <input
+            type="text"
+            id="sql-search"
+            placeholder="Введите SQL-команду..."
+        >
+
+        <ul id="sql-list"></ul>
+
+    </div>
+
+    <div class="dynamic-card">
+
+        <h3>Проверь свои знания</h3>
+
+        <p>
+            Какой оператор фильтрует
+            результаты группировки?
+        </p>
+
+        <button onclick="checkAnswer('WHERE')">
+            WHERE
+        </button>
+
+        <button onclick="checkAnswer('HAVING')">
+            HAVING
+        </button>
+
+        <button onclick="checkAnswer('ORDER BY')">
+            ORDER BY
+        </button>
+
+        <p id="quiz-result"></p>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script><body><aside><small>ORACLE SQL 12c</small><h2>SQL Handbook</h2><nav><a class="active" href="index.html">Главная</a><a class="" href="about/index.html">О сайте</a><a class="" href="blog/post1.html">Блог</a><a class="" href="basics/select.html">SELECT</a><a class="" href="basics/filter.html">Фильтрация и сортировка</a><a class="" href="queries/join.html">JOIN</a><a class="" href="queries/aggregate.html">Агрегатные функции</a><a class="" href="queries/subquery.html">Подзапросы</a><a class="" href="advanced/cte.html">CTE</a><a class="" href="advanced/window.html">Оконные функции</a><a class="" href="plsql/index.html">PL/SQL</a><a class="" href="architecture/index.html">Архитектура</a><a class="" href="materials/index.html">Материалы</a></nav></aside><main><small>УЧЕБНАЯ ДОКУМЕНТАЦИЯ / CDN</small><h1>Главная</h1><article><p>Справочник Oracle SQL 12c. Учебный проект по исследованию CDN.</p><pre><code>SELECT * FROM employees;</code></pre><img src="images/test.jpg" alt="Учебная схема базы данных"><div class="tiles"><a class="tile" href="about/index.html">О сайте</a><a class="tile" href="blog/post1.html">Блог</a><a class="tile" href="basics/select.html">SELECT</a><a class="tile" href="basics/filter.html">Фильтрация и сортировка</a><a class="tile" href="queries/join.html">JOIN</a><a class="tile" href="queries/aggregate.html">Агрегатные функции</a><a class="tile" href="queries/subquery.html">Подзапросы</a><a class="tile" href="advanced/cte.html">CTE</a><a class="tile" href="advanced/window.html">Оконные функции</a><a class="tile" href="plsql/index.html">PL/SQL</a><a class="tile" href="architecture/index.html">Архитектура</a><a class="tile" href="materials/index.html">Материалы</a></div></article><a href="index.html">← На главную</a><footer>Учебный проект · Версия 1.0</footer></main></body></html>
